@@ -1,0 +1,10 @@
+name: qk-ci-test
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on:
+      size: luxor-ubuntu-small-2c-4g
+      image: tenki-standard-24-04
+    steps:
+      - run: echo hello
