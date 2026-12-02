@@ -1,0 +1,8 @@
+name: qk-test
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: luxor-ubuntu-small-2c-4g
+    steps:
+      - run: echo hello
